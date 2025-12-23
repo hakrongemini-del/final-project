@@ -6,15 +6,47 @@
     <title>Group Project Manager</title>
     <style>
         body { font-family: sans-serif; padding: 20px; }
+        .form-container { margin-bottom: 20px; padding: 15px; border: 1px solid #ccc; background: #f9f9f9; }
+        input { padding: 8px; margin-right: 10px; }
         table { border-collapse: collapse; width: 100%; margin-top: 20px; }
         th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
         th { background-color: #f2f2f2; }
-        .form-container { margin-bottom: 20px; padding: 15px; border: 1px solid #ccc; }
     </style>
 </head>
 <body>
     <h1>Student Data Management</h1>
-    <div id="app">
-        </div>
+
+    <div class="form-container">
+        <h3>Add/Edit Student</h3>
+        <input type="text" id="name" placeholder="Student Name">
+        <input type="number" id="score" placeholder="Score">
+        <button onclick="alert('Data Saved!')">Save to Database</button>
+    </div>
+
+    <h3>Current Students</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Score</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>001</td>
+                <td>Sok Dara</td>
+                <td>85</td>
+                <td><button>Edit</button></td>
+            </tr>
+            <tr>
+                <td>002</td>
+                <td>Chan Vanna</td>
+                <td>92</td>
+                <td><button>Edit</button></td>
+            </tr>
+        </tbody>
+    </table>
 </body>
 </html>
